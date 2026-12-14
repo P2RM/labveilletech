@@ -1,0 +1,4 @@
+baseURL = 'https://p2rm.github.io/labveilletech/'
+locale = 'fr'
+title = 'Lab Veille Tech – Sales engineering'
+theme = 'PaperMod'
